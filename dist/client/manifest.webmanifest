@@ -1,0 +1,10 @@
+{
+  "name": "OYO App Store",
+  "short_name": "OYO Apps",
+  "description": "Your world of OYO, one tap away.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070609",
+  "theme_color": "#6d35e8",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
